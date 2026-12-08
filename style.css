@@ -1,5 +1,4 @@
 
-/* GENERAL SETTINGS */
 * {
     margin: 0;
     padding: 0;
@@ -24,7 +23,7 @@ body {
     );
 }
 
-/* HEADING */
+
 .heading {
     position: absolute;
     top: 12%;
@@ -54,7 +53,7 @@ body {
     transform: rotate(-2deg);
 }
 
-/* SUN */
+
 .sun {
     position: absolute;
     top: 7%;
@@ -75,7 +74,7 @@ body {
     border-radius: 50%;
 }
 
-/* CLOUDS */
+
 .cloud {
     position: absolute;
     width: 120px;
@@ -132,7 +131,7 @@ body {
     animation-delay: 1s;
 }
 
-/* HILLS */
+
 .hills {
     position: absolute;
     bottom: 30%;
@@ -167,7 +166,7 @@ body {
     right: -100px;
 }
 
-/* BUSHES */
+
 .bushes {
     position: absolute;
     bottom: 29%;
@@ -178,7 +177,7 @@ body {
     z-index: 2;
 }
 
-/* FENCE */
+
 .fence {
     position: absolute;
     bottom: 29%;
@@ -216,7 +215,7 @@ body {
     right: 0;
 }
 
-/* TRUCK */
+
 .truck {
     position: absolute;
     width: 420px;
@@ -270,7 +269,7 @@ body {
     right: 0;
 }
 
-/* TRUCK BODY */
+
 .truck-body {
     position: absolute;
     bottom: 40px;
@@ -283,7 +282,7 @@ body {
     z-index: 2;
 }
 
-/* CABIN */
+
 .cabin {
     position: absolute;
     bottom: 40px;
@@ -296,7 +295,7 @@ body {
     z-index: 3;
 }
 
-/* WINDOW */
+
 .window {
     position: absolute;
     top: 18px;
@@ -308,7 +307,7 @@ body {
     border-radius: 30px 35px 8px 8px;
 }
 
-/* DOOR HANDLE */
+
 .door-handle {
     position: absolute;
     bottom: 40px;
@@ -319,7 +318,7 @@ body {
     border-radius: 10px;
 }
 
-/* BUMPER */
+
 .bumper {
     position: absolute;
     bottom: 35px;
@@ -332,7 +331,7 @@ body {
     z-index: 4;
 }
 
-/* HEADLIGHT */
+
 .headlight {
     position: absolute;
     bottom: 100px;
@@ -346,7 +345,7 @@ body {
     animation: glow 2s infinite alternate;
 }
 
-/* WHEELS */
+
 .wheel {
     position: absolute;
     bottom: 0;
@@ -377,7 +376,7 @@ body {
     border-radius: 50%;
 }
 
-/* ROAD */
+
 .road {
     position: absolute;
     bottom: 0;
@@ -404,7 +403,7 @@ body {
     animation: roadMove 2s linear infinite;
 }
 
-/* FOOTER */
+
 footer {
     position: absolute;
     bottom: 4%;
@@ -428,7 +427,7 @@ footer {
     }
 }
 
-/* Moving Road */
+
 @keyframes roadMove {
     from {
         transform: translateX(0);
@@ -438,7 +437,7 @@ footer {
     }
 }
 
-/* Truck Movement */
+
 @keyframes drive {
     from {
         transform: translateX(-20px) translateY(0);
@@ -448,7 +447,7 @@ footer {
     }
 }
 
-/* Floating Clouds */
+
 @keyframes float {
     0%, 100% {
         transform: translateY(0);
@@ -458,7 +457,7 @@ footer {
     }
 }
 
-/* Sun Animation */
+
 @keyframes pulse {
     0%, 100% {
         transform: scale(1);
@@ -468,7 +467,7 @@ footer {
     }
 }
 
-/* Headlight Glow */
+
 @keyframes glow {
     from {
         box-shadow: 0 0 3px #ffdf73;
@@ -478,7 +477,7 @@ footer {
     }
 }
 
-/* MOBILE RESPONSIVENESS */
+
 @media (max-width: 600px) {
 
     .truck {
